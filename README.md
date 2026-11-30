@@ -27,7 +27,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/drayshr5MZHNpO69F">
+  <a href="https://share.google/sZC7FbnFmJ7y53RAq">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
@@ -195,7 +195,7 @@ Prepare slides with clear takeaways.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/drayshr5MZHNpO69F">
+  <a href="https://share.google/sZC7FbnFmJ7y53RAq">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Start the Guide" />
   </a>
 </div>
@@ -316,7 +316,7 @@ Yes — cloud deploy notes.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/drayshr5MZHNpO69F">
+  <a href="https://share.google/sZC7FbnFmJ7y53RAq">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
